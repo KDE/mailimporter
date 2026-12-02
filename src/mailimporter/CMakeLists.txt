@@ -230,7 +230,11 @@ install(
     DESTINATION ${KDE_INSTALL_INCLUDEDIR}/KPim6/MailImporter
     COMPONENT Devel
 )
-ecm_generate_qdoc(KPim6MailImporter mailimporter.qdocconf)
+ecm_generate_qdoc(KPim6MailImporter mailimporter.qdocconf
+    HEADERS
+        ${MAILIMPORTER_FILES}
+        mailimporter_qdocmoduleheader.h
+)
 
 ecm_add_installed_library_check(KPim6MailImporter
     PACKAGE_NAME "KPim6MailImporter"
