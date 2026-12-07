@@ -75,7 +75,7 @@ private:
     /*! true if the current parsing file is the folder file */
     bool currentIsFolderFile;
 
-    /*! Folder structure with following  4 entries:
+    /* Folder structure with following  4 entries:
       1. descriptive folder name
       2. filename
       3. ID of current folder
@@ -88,6 +88,5 @@ private:
 
     /*! name of the current folder */
     QString folderName;
-    /*! name of the chosen folder */
 };
 }

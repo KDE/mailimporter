@@ -82,7 +82,7 @@ private:
     /*! the working directory */
     QDir dir;
 
-    /*! Folder structure here has 5 entries. */
+    /* Folder structure here has 5 entries. */
     using FolderStructure = FolderStructureBase<5>;
     /*! List with the folder matrix, which contains following strings:
       1. type (2 for root-folder, 1 for folder, 0 for mailarchiv)
