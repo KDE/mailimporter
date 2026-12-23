@@ -4,13 +4,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008, 2010.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kmailcvt\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-11 01:03+0000\n"
-"PO-Revision-Date: 2024-08-30 16:43+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -56,7 +57,7 @@ msgstr "Balsa"
 #: mailimporter/filters/filterthunderbird.cpp:171
 #, kde-format
 msgid "No directory selected."
-msgstr "Nav atlasīta mape"
+msgstr "Nav atlasīta mape."
 
 #: mailimporter/filters/filterbalsa.cpp:99
 #: mailimporter/filters/filterevolution.cpp:70
@@ -70,7 +71,7 @@ msgstr "Nav atlasīta mape"
 #: mailimporter/filters/filterthunderbird.cpp:180
 #, kde-format
 msgid "No files found for import."
-msgstr "nav atrastas importējamas datnes"
+msgstr "Nav atrastas importējamas datnes."
 
 #: mailimporter/filters/filterbalsa.cpp:110
 #: mailimporter/filters/filterevolution.cpp:84
@@ -103,9 +104,9 @@ msgstr "Beidza importēt vēstules no „%1“"
 #, kde-format
 msgid "1 duplicate message not imported"
 msgid_plural "%1 duplicate messages not imported"
-msgstr[0] "Nav importēta %1 atkārtojošās vēstule"
-msgstr[1] "Nav importētas %1 atkārtojošās vēstules"
-msgstr[2] "Nav importēts %1 atkārtojošos vēstuļu"
+msgstr[0] "%1 dublēta vēstule netika importēta"
+msgstr[1] "%1 dublētas vēstules netika importētas"
+msgstr[2] "%1 dublētu vēstuļu netika importēts"
 
 #: mailimporter/filters/filterbalsa.cpp:117
 #: mailimporter/filters/filterevolution_v2.cpp:133
@@ -122,7 +123,7 @@ msgstr[2] "Nav importēts %1 atkārtojošos vēstuļu"
 #: mailimporter/filters/filterthunderbird.cpp:218
 #, kde-format
 msgid "Finished import, canceled by user."
-msgstr "Importēšana beigta, pārtrauca lietotājs."
+msgstr "Importēšana beigta, to atcēla lietotājs."
 
 #: mailimporter/filters/filterbalsa.cpp:164
 #: mailimporter/filters/filterevolution_v3.cpp:161
@@ -213,7 +214,7 @@ msgid ""
 msgstr ""
 "<p><b>„Evolution 1.x“ importēšanas filtrs</b></p><p>Norādiet „Evolution“ e-"
 "pasta pamata mapi (parasti ~/evolution/local).</p><p>Tā kā ir iespējams "
-"atjaunot mapju struktūru, to saglabās mapē: „Evolution-imports.</p>"
+"atjaunot mapju struktūru, to saglabās mapē: „Evolution-imports“.</p>"
 
 #: mailimporter/filters/filterevolution.cpp:36
 #, kde-format
@@ -258,10 +259,9 @@ msgstr "Importē vēstules no „%1“..."
 #: mailimporter/filters/filterpmail.cpp:252
 #: mailimporter/filters/filterthebat.cpp:225
 #: mailimporter/filters/filterthunderbird.cpp:310
-#, fuzzy, kde-format
-#| msgid "Error: failed to read temporary file at %1"
+#, kde-format
 msgid "Unable to create temporary file."
-msgstr "Kļūda: neizdevās nolasīt pagaidu datni „%1“"
+msgstr "Neizdevās izveidot pagaidu datni."
 
 #: mailimporter/filters/filterevolution_v2.cpp:23
 #, kde-format
@@ -283,7 +283,7 @@ msgstr ""
 "p><p><b>Piezīme:</b> nekad nenorādiet mapi, kas <u>nesatur</u> „mbox“ datnes "
 "(piemēram, „maildir“ mapi) — pretējā gadījumā iegūsiet daudz jaunu mapju.</"
 "p><p>Tā kā ir iespējams atjaunot mapju struktūru, tās saglabās mapē "
-"„Evolution-imports.</p>"
+"„Evolution-imports“.</p>"
 
 #: mailimporter/filters/filterevolution_v2.cpp:43
 #, kde-format
@@ -313,9 +313,9 @@ msgid ""
 "folders will be stored under: \"Evolution-Import\".</p>"
 msgstr ""
 "<p><b>„Evolution 3.x“ importēšanas filtrs</b></p><p>Norādiet „Evolution“ e-"
-"pasta pamata mapi (parasti ~/.local/share/evolution/mail/).</p><p>Tā kā ir "
-"iespējams atjaunot mapju struktūru, to saglabās mapē: „Evolution-imports“.</"
-"p>"
+"pasta pamata mapi (parasti ~/.local/share/evolution/mail/local/).</p><p>Tā "
+"kā ir iespējams atjaunot mapju struktūru, to saglabās mapē: „Evolution-"
+"imports“.</p>"
 
 #: mailimporter/filters/filterevolution_v3.cpp:40
 #, kde-format
@@ -370,9 +370,9 @@ msgstr ""
 "<p><b>„KMail“ importēšanas filtrs</b></p><p>Norādiet importējamo „KMail“ "
 "vēstuļu pamata mapi.</p><p><b>Piezīme:</b> nekad nenorādiet jūsu aktīvo "
 "lokālo „KMail“ mapi (parasti „~/Mail“ vai „~/.kde/share/apps/kmail/mail“) — "
-"šādā gadījumā, „ImportWizard“ var iesprūst bezgalīgā ciklā. </p><p>Šis "
-"filtrs neimportē „KMail“ mapes ar „mbox“ datnēm.</p><p>Tā kā ir iespējams "
-"atjaunot mapju struktūru, tās saglabās lokālajā mapē: „KMail-Import“.</p>"
+"šādā gadījumā „ImportWizard“ var iesprūst bezgalīgā ciklā. </p><p>Šis filtrs "
+"neimportē „KMail“ mapes ar „mbox“ datnēm.</p><p>Tā kā ir iespējams atjaunot "
+"mapju struktūru, tās saglabās lokālajā mapē: „KMail-Import“.</p>"
 
 #: mailimporter/filters/filterkmail_maildir.cpp:177
 #, kde-format
@@ -398,7 +398,7 @@ msgstr ""
 #: mailimporter/filters/filterkmailarchive.cpp:72
 #, kde-format
 msgid "Importing folder '%1'..."
-msgstr "Importēt mapi „%1“..."
+msgstr "Importē mapi „%1“..."
 
 #: mailimporter/filters/filterkmailarchive.cpp:98
 #, kde-format
@@ -547,9 +547,9 @@ msgstr ""
 #, kde-format
 msgid "1 duplicate message not imported to folder %2 in KMail"
 msgid_plural "%1 duplicate messages not imported to folder %2 in KMail"
-msgstr[0] "„KMail“ mapē „%2“ neimportēja %1 atkārtojošos vēstuli"
-msgstr[1] "„KMail“ mapē „%2“ neimportēja %1 atkārtojošas vēstules"
-msgstr[2] "„KMail“ mapē „%2“ neimportēja %1 atkārtojošu vēstuļu"
+msgstr[0] "%1 dublēta vēstule netika importēta „KMail“ mapē „%2“"
+msgstr[1] "%1 dublētas vēstules netika importētas „KMail“ mapē „%2“"
+msgstr[2] "%1 dublētu vēstuļu netika importēts „KMail“ mapē „%2“"
 
 #: mailimporter/filters/filtermailmangzip.cpp:21
 #, kde-format
@@ -608,7 +608,7 @@ msgstr ""
 #: mailimporter/filters/filtermbox.cpp:40
 #, kde-format
 msgid "mbox Files"
-msgstr "„mbox“ datnes (*)"
+msgstr "„mbox“ datnes"
 
 #: mailimporter/filters/filteroe.cpp:35
 #, kde-format
@@ -635,9 +635,9 @@ msgstr ""
 "mape, kurā atrodas pasts, meklējot „.dbx“ vai „.mbx“ datnes mapē "
 "<ul><li><i>C:\\Windows\\Application Data</i>, ja izmantojat „Windows 9x“</"
 "li><li><i>Documents and Settings</i>, ja izmantojat „Windows 2000“ vai "
-"jaunāku versiju</li></ul></p><p><b>Piezīme:</b>tā kā ir iespējams atjaunot "
-"mapju struktūru, to no „Outlook Express“ 5 un 6 saglabās mapē: „OE-Import“.</"
-"p>"
+"jaunāku versiju</li></ul></p><p><b>Piezīme:</b> tā kā ir iespējams atjaunot "
+"mapju struktūru, mapes no „Outlook Express“ 5 un 6 saglabās lokālajā mapē: "
+"„OE-Import“.</p>"
 
 #: mailimporter/filters/filteroe.cpp:69
 #, kde-format
@@ -728,15 +728,15 @@ msgid ""
 "prefixed by PLAIN-</p><p>This filter will import all .msg, .eml and .txt "
 "emails.</p>"
 msgstr ""
-"<p>Norādiet mapi, kas satur jūsu sistēmas e-pasta vēstules. E-pasta vēstules "
-"parasti atrodas tāda paša nosaukuma mapē, kādā tās ir programmā, bet priekšā "
-"var būt pielikts „PLAIN-“</p><p>Šis filtrs importēs visas „.msg“, „.eml“ un "
-"„.txt“ e-pasta vēstules.</p>"
+"<p>Norādiet mapi, kurā jūsu sistēmā atrodas e-pasta vēstules. Vēstules tiek "
+"ievietotas mapē ar tādu pašu nosaukumu kā mape, kurā tās atradās, priekšā "
+"pieliekot „PLAIN-“</p><p>Šis filtrs importēs visas „.msg“, „.eml“ un „.txt“ "
+"e-pasta vēstules.</p>"
 
 #: mailimporter/filters/filterpmail.cpp:24
 #, kde-format
 msgid "Import Folders From Pegasus-Mail"
-msgstr "Importēt mapes no „Pegusus-Mail“"
+msgstr "Importēt mapes no „Pegasus-Mail“"
 
 #: mailimporter/filters/filterpmail.cpp:25
 #, kde-format
@@ -865,7 +865,7 @@ msgid ""
 "recreate the folder structure, the folders will be stored under: \"TheBat-"
 "Import\" in your local account.</p>"
 msgstr ""
-"<p><b>„The Bat!“ importēšanas filtrs</b></p><p>Norādiet „The Bat!“ lokāloe-"
+"<p><b>„The Bat!“ importēšanas filtrs</b></p><p>Norādiet „The Bat!“ lokālo e-"
 "pasta vēstuļu mapi, ko vēlaties importēt.</p><p><b>Piezīme:</b> šis filtrs "
 "importē „*.tbb“ datnes no „The Bat!“ lokālās mapes, tas ir, no POP kontiem, "
 "bet ne no IMAP/DIMAP kontiem.</p><p>Tā kā ir iespējams atjaunot mapju "
@@ -921,7 +921,7 @@ msgstr "Geary"
 #, kde-format
 msgctxt "name of nylas application"
 msgid "Nylas"
-msgstr ""
+msgstr "Nylas"
 
 #: mailimporter/selectthunderbirdprofilewidget.cpp:22
 #, kde-format
@@ -982,7 +982,7 @@ msgstr "Kļūda: neizdevās nolasīt pagaidu datni „%1“"
 #: mailimporterakonadi/filterimporterakonadi.cpp:125
 #, kde-format
 msgid "<b>Warning:</b> Got a bad message folder, adding to root folder."
-msgstr "<b>Uzmanību:</b> iegūta slikta vēstuļu mape, pievieno saknes mapei."
+msgstr "<b>Uzmanību:</b> iegūta bojāta vēstuļu mape, to pievieno saknes mapei."
 
 #: mailimporterakonadi/filterimporterakonadi.cpp:170
 #, kde-format
@@ -1012,12 +1012,12 @@ msgstr "<b>Uzmanību:</b> mapē „%1“ ir nederīga vēstule."
 #: mailimporterakonadi/filterimporterakonadi.cpp:279
 #, kde-format
 msgid "<b>Error:</b> Could not add message to folder %1. Reason: %2"
-msgstr "<b>Kļūda:</b> Nevarēja mapei „%1“ pievienot vēstuli. Iemesls: %2"
+msgstr "<b>Kļūda:</b> neizdevās pievienot vēstuli mapei „%1“. Iemesls: %2"
 
 #: mailimporterakonadi/filterimporterakonadi.cpp:299
 #, kde-format
 msgid "Unable to retrieve folder for folder path %1."
-msgstr "Neizdevās izgūt mapi mapes ceļam „%1“"
+msgstr "Neizdevās izgūt mapi mapes ceļam „%1“."
 
 #~ msgid "Importing in progress..."
 #~ msgstr "Notiek importēšana..."
